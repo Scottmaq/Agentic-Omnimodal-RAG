@@ -1,0 +1,8 @@
+# 忽略聊天记录文件
+multi_chat_memory.json
+
+# 忽略 Python 缓存和虚拟环境
+__pycache__/
+*.pyc
+.venv/
+venv/
